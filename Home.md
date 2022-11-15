@@ -8,14 +8,14 @@ f(n) = \begin{cases}
 \end{cases}
 $$
 
+The conjecture is that for all integers n, the following sequence will fall into the cycle 4-2-1.
+
 $$\begin{cases}
-u_{i+1}(n) = f(u_i), \\
-u_0(n) = n 
+u_{i+1} = f(u_i), \\
+u_0 = n 
 \end{cases}
 $$ 
 
-
-The conjecture is that for all integers n, the sequence u(n) will fall into the cycle 4-2-1.
 
 # Goal of this software
 It first began as an exercise to learn the Rust language and it turned out it was fun.
